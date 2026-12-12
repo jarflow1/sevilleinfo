@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 820 190">
+  <defs>
+    <path id="fir" d="M0-100L-6-79-3-80-11-68-6-70-15-56-7-59-19-43-9-46-23-31-11-34-26-16-14-20-29-6-2-10-2 1H2V-10L28-6 13-19 27-16 10-35 23-30 9-46 20-42 8-59 15-56 6-70 12-68 3-81 6-79Z"/>
+    <linearGradient id="ridge" x2="0" y2="1">
+      <stop stop-color="#81c49a"/><stop offset="1" stop-color="#16443d"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#e2ff9e" stop-opacity=".69"/><stop offset=".45" stop-color="#88dc94" stop-opacity=".28"/><stop offset="1" stop-color="#4ad9a7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="440" cy="163" rx="396" ry="162" fill="url(#aura)"/>
+  <path fill="url(#ridge)" opacity=".46" d="M0 186 90 171 210 141 254 134 314 96 330 102 367 81 441 119 487 99 532 98 586 126 692 87 820 135V190H0Z"/>
+  <path fill="#f7ffdb" opacity=".52" d="M330 102 367 81 401 99 375 91 380 96 364 88 353 96 354 92ZM290 112 314 96 330 102 313 100 315 103Z"/>
+  <g fill="#28554a">
+    <path d="M0 177 20 177 40 176 60 176 80 174 100 172 120 169 140 165 160 160 180 155 200 148 220 143 240 140 260 136 280 133 300 130 320 128 340 126 360 125 380 125 400 126 420 128 440 131 460 134 480 137 500 141 520 144 540 147 560 150 580 152 600 153 620 153 640 152 660 150 680 148 700 145 720 142 740 138 760 135 780 131 800 129 820 127V190H0Z"/>
+    <use xlink:href="#fir" transform="translate(8 183) scale(0.01)"/>
+    <use xlink:href="#fir" transform="translate(32 183) scale(0.01)"/>
+    <use xlink:href="#fir" transform="translate(52 182) scale(0.06)"/>
+    <use xlink:href="#fir" transform="translate(78 181) scale(0.05)"/>
+    <use xlink:href="#fir" transform="translate(99 178) scale(0.10)"/>
+    <use xlink:href="#fir" transform="translate(124 174) scale(0.04)"/>
+    <use xlink:href="#fir" transform="translate(141 171) scale(0.13)"/>
+    <use xlink:href="#fir" transform="translate(162 166) scale(0.07)"/>
+    <use xlink:href="#fir" transform="translate(177 162) scale(0.10)"/>
+    <use xlink:href="#fir" transform="translate(207 152) scale(0.20)"/>
+    <use xlink:href="#fir" transform="translate(223 149) scale(0.27)"/>
+    <use xlink:href="#fir" transform="translate(246 145) scale(0.15)"/>
+    <use xlink:href="#fir" transform="translate(264 142) scale(0.14)"/>
+    <use xlink:href="#fir" transform="translate(287 138) scale(0.27)"/>
+    <use xlink:href="#fir" transform="translate(314 134) scale(0.17)"/>
+    <use xlink:href="#fir" transform="translate(325 133) scale(0.15)"/>
+    <use xlink:href="#fir" transform="translate(348 131) scale(0.32)"/>
+    <use xlink:href="#fir" transform="translate(367 131) scale(0.34)"/>
+    <use xlink:href="#fir" transform="translate(387 131) scale(0.22)"/>
+    <use xlink:href="#fir" transform="translate(410 133) scale(0.15)"/>
+    <use xlink:href="#fir" transform="translate(435 136) scale(0.26)"/>
+    <use xlink:href="#fir" transform="translate(449 138) scale(0.24)"/>
+    <use xlink:href="#fir" transform="translate(482 144) scale(0.24)"/>
+    <use xlink:href="#fir" transform="translate(501 147) scale(0.16)"/>
+    <use xlink:href="#fir" transform="translate(518 150) scale(0.16)"/>
+    <use xlink:href="#fir" transform="translate(540 153) scale(0.13)"/>
+    <use xlink:href="#fir" transform="translate(563 156) scale(0.15)"/>
+    <use xlink:href="#fir" transform="translate(579 158) scale(0.27)"/>
+    <use xlink:href="#fir" transform="translate(606 159) scale(0.16)"/>
+    <use xlink:href="#fir" transform="translate(627 159) scale(0.35)"/>
+    <use xlink:href="#fir" transform="translate(643 158) scale(0.19)"/>
+    <use xlink:href="#fir" transform="translate(660 156) scale(0.41)"/>
+    <use xlink:href="#fir" transform="translate(690 153) scale(0.13)"/>
+    <use xlink:href="#fir" transform="translate(707 150) scale(0.13)"/>
+    <use xlink:href="#fir" transform="translate(732 146) scale(0.39)"/>
+    <use xlink:href="#fir" transform="translate(746 143) scale(0.13)"/>
+    <use xlink:href="#fir" transform="translate(775 138) scale(0.16)"/>
+    <use xlink:href="#fir" transform="translate(788 136) scale(0.46)"/>
+    <use xlink:href="#fir" transform="translate(814 133) scale(0.24)"/>
+    <use xlink:href="#fir" transform="translate(828 132) scale(0.34)"/>
+  </g>
+  <g fill="#123630">
+    <path d="M0 181 20 181 40 181 60 182 80 183 100 183 120 183 140 182 160 181 180 179 200 176 220 174 240 172 260 170 280 167 300 163 320 159 340 155 360 151 380 147 400 143 420 140 440 138 460 136 480 136 500 136 520 138 540 140 560 143 580 147 600 151 620 155 640 159 660 163 680 167 700 170 720 172 740 174 760 174 780 174 800 172 820 170V190H0Z"/>
+    <use xlink:href="#fir" transform="translate(8 187) scale(0.02)"/>
+    <use xlink:href="#fir" transform="translate(47 187) scale(0.06)"/>
+    <use xlink:href="#fir" transform="translate(70 188) scale(0.03)"/>
+    <use xlink:href="#fir" transform="translate(97 189) scale(0.04)"/>
+    <use xlink:href="#fir" transform="translate(119 189) scale(0.16)"/>
+    <use xlink:href="#fir" transform="translate(146 188) scale(0.14)"/>
+    <use xlink:href="#fir" transform="translate(175 186) scale(0.26)"/>
+    <use xlink:href="#fir" transform="translate(205 181) scale(0.29)"/>
+    <use xlink:href="#fir" transform="translate(233 179) scale(0.17)"/>
+    <use xlink:href="#fir" transform="translate(254 177) scale(0.40)"/>
+    <use xlink:href="#fir" transform="translate(288 172) scale(0.31)"/>
+    <use xlink:href="#fir" transform="translate(307 168) scale(0.21)"/>
+    <use xlink:href="#fir" transform="translate(334 162) scale(0.60)"/>
+    <use xlink:href="#fir" transform="translate(366 156) scale(0.23)"/>
+    <use xlink:href="#fir" transform="translate(391 151) scale(0.13)"/>
+    <use xlink:href="#fir" transform="translate(414 147) scale(0.12)"/>
+    <use xlink:href="#fir" transform="translate(447 143) scale(0.51)"/>
+    <use xlink:href="#fir" transform="translate(478 142) scale(0.13)"/>
+    <use xlink:href="#fir" transform="translate(503 143) scale(0.18)"/>
+    <use xlink:href="#fir" transform="translate(524 144) scale(0.40)"/>
+    <use xlink:href="#fir" transform="translate(558 149) scale(0.36)"/>
+    <use xlink:href="#fir" transform="translate(584 154) scale(0.20)"/>
+    <use xlink:href="#fir" transform="translate(609 159) scale(0.38)"/>
+    <use xlink:href="#fir" transform="translate(634 164) scale(0.14)"/>
+    <use xlink:href="#fir" transform="translate(666 170) scale(0.48)"/>
+    <use xlink:href="#fir" transform="translate(688 174) scale(0.36)"/>
+    <use xlink:href="#fir" transform="translate(721 178) scale(0.31)"/>
+    <use xlink:href="#fir" transform="translate(746 180) scale(0.53)"/>
+    <use xlink:href="#fir" transform="translate(768 180) scale(0.15)"/>
+    <use xlink:href="#fir" transform="translate(800 178) scale(0.58)"/>
+    <use xlink:href="#fir" transform="translate(822 176) scale(0.64)"/>
+  </g>
+  <g fill="#081b19">
+    <path d="M0 186 20 181 40 177 60 173 80 170 100 167 120 166 140 164 160 163 180 162 200 162 220 163 240 166 260 169 280 172 300 175 320 177 340 179 360 181 380 182 400 182 420 182 440 181 460 179 480 178 500 175 520 173 540 170 560 166 580 163 600 160 620 157 640 154 660 151 680 149 700 148 720 147 740 146 760 146 780 147 800 148 820 150V190H0Z"/>
+    <use xlink:href="#fir" transform="translate(8 190) scale(0.00)"/>
+    <use xlink:href="#fir" transform="translate(55 180) scale(0.02)"/>
+    <use xlink:href="#fir" transform="translate(87 175) scale(0.06)"/>
+    <use xlink:href="#fir" transform="translate(130 171) scale(0.29)"/>
+    <use xlink:href="#fir" transform="translate(171 168) scale(0.27)"/>
+    <use xlink:href="#fir" transform="translate(206 167) scale(0.08)"/>
+    <use xlink:href="#fir" transform="translate(239 172) scale(0.52)"/>
+    <use xlink:href="#fir" transform="translate(282 179) scale(0.18)"/>
+    <use xlink:href="#fir" transform="translate(317 183) scale(0.30)"/>
+    <use xlink:href="#fir" transform="translate(358 187) scale(0.84)"/>
+    <use xlink:href="#fir" transform="translate(391 188) scale(0.22)"/>
+    <use xlink:href="#fir" transform="translate(435 187) scale(0.24)"/>
+    <use xlink:href="#fir" transform="translate(464 185) scale(0.32)"/>
+    <use xlink:href="#fir" transform="translate(510 180) scale(0.12)"/>
+    <use xlink:href="#fir" transform="translate(550 174) scale(0.72)"/>
+    <use xlink:href="#fir" transform="translate(578 169) scale(0.77)"/>
+    <use xlink:href="#fir" transform="translate(627 162) scale(0.78)"/>
+    <use xlink:href="#fir" transform="translate(662 157) scale(0.33)"/>
+    <use xlink:href="#fir" transform="translate(697 154) scale(0.12)"/>
+    <use xlink:href="#fir" transform="translate(732 152) scale(1.04)"/>
+    <use xlink:href="#fir" transform="translate(769 152) scale(0.47)"/>
+    <use xlink:href="#fir" transform="translate(812 155) scale(0.13)"/>
+  </g>
+</svg>

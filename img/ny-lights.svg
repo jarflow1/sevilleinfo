@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 264 46">
+  <defs>
+    <radialGradient id="halo">
+      <stop stop-color="#fff7ba" stop-opacity=".9"/><stop offset=".23" stop-color="#ffd36b" stop-opacity=".42"/><stop offset="1" stop-color="#ffb625" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="mint">
+      <stop stop-color="#fbffd8"/><stop offset=".22" stop-color="#c1fa70" stop-opacity=".4"/><stop offset="1" stop-color="#afe761" stop-opacity="0"/>
+    </radialGradient>
+    <g id="bulb">
+      <path stroke="#858368" stroke-width="2" d="M0 0V4"/>
+      <ellipse cy="6" rx="2.2" ry="3.4" fill="currentColor"/>
+    </g>
+  </defs>
+  <path d="M0 2Q66 30 132 2Q198 30 264 2" stroke="#6e7256" fill="none"/>
+  <g transform="translate(12 6.6) rotate(-25)"><circle cy="6" r="16" fill="url(#halo)"/><use xlink:href="#bulb" color="#fff5c5"/></g>
+  <g transform="translate(39 13.7) rotate(-8)"><circle cy="6" r="13" fill="url(#mint)"/><use xlink:href="#bulb" color="#daff9b"/></g>
+  <g transform="translate(66 16.0) rotate(0)"><circle cy="6" r="19" fill="url(#halo)"/><use xlink:href="#bulb" color="#fff5c5"/></g>
+  <g transform="translate(93 13.7) rotate(13)"><circle cy="6" r="14" fill="url(#halo)"/><use xlink:href="#bulb" color="#fff5c5"/></g>
+  <g transform="translate(120 6.6) rotate(23)"><circle cy="6" r="12" fill="url(#mint)"/><use xlink:href="#bulb" color="#daff9b"/></g>
+  <g transform="translate(144 6.6) rotate(-25)"><circle cy="6" r="16" fill="url(#halo)"/><use xlink:href="#bulb" color="#fff5c5"/></g>
+  <g transform="translate(171 13.7) rotate(-8)"><circle cy="6" r="13" fill="url(#halo)"/><use xlink:href="#bulb" color="#fff5c5"/></g>
+  <g transform="translate(198 16.0) rotate(0)"><circle cy="6" r="19" fill="url(#mint)"/><use xlink:href="#bulb" color="#daff9b"/></g>
+  <g transform="translate(225 13.7) rotate(13)"><circle cy="6" r="14" fill="url(#halo)"/><use xlink:href="#bulb" color="#fff5c5"/></g>
+  <g transform="translate(252 6.6) rotate(23)"><circle cy="6" r="12" fill="url(#halo)"/><use xlink:href="#bulb" color="#fff5c5"/></g>
+</svg>

@@ -79,3 +79,108 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
   .footer-socials{gap:8px 22px}.footer-legal{grid-column:auto;margin-top:8px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.site-nav,.menu-toggle span{transition:none}}
+
+/* New Year, 1 December – 14 January (Moscow). All artwork is decorative. */
+html.ny{
+  --line:#273530;
+  --panel:#0e1b17;
+  --snow:url("img/ny-snow.svg");
+  --ornaments:url("img/ny-disco.svg") center bottom/100% auto no-repeat;
+  --frost:radial-gradient(ellipse 78% 440px at 53% 0,#12382f 0%,#0b1a17 53%,transparent 100%);
+}
+.ny body{background:var(--frost),var(--bg)}
+.ny .site-header{background:#090f0ef7}
+.ny .site-header .brand::before,.ny body::before,.ny .hero::before,.ny .hero-copy::after,
+.ny main:has(>.back)::before,.ny .tour-promo::before{
+  content:"";position:absolute;pointer-events:none
+}
+.ny .site-header .brand::before{
+  width:33px;height:25px;left:-13px;top:-11px;
+  background:url("img/ny-hat.svg") center/contain no-repeat
+}
+/* The lights scroll away with the page, clear of the sticky menu. */
+.ny body::before{
+  inset:76px 0 auto;z-index:3;height:46px;
+  background:url("img/ny-lights.svg") repeat-x center top/264px 46px
+}
+.ny .hero{position:relative;isolation:isolate;padding-block:54px 44px}
+.ny .hero::before{
+  z-index:-1;inset:0;background:var(--snow) repeat center top/440px 248px;
+  opacity:.55;mask-image:linear-gradient(90deg,#0006 25%,#000 50%,#0009)
+}
+.ny .hero-copy{
+  --ornament-width:clamp(168px,21vw,296px);
+  position:relative;grid-template-columns:minmax(0,1.32fr) var(--ornament-width) minmax(270px,1fr);
+  column-gap:16px
+}
+.ny .hero-copy::after{
+  grid-column:2/3;top:-54px;left:0;width:100%;aspect-ratio:300/315;max-height:244px;
+  background:var(--ornaments)
+}
+.ny .hero p{text-wrap:balance}
+.ny .upcoming{grid-column:3;background:#091411c9;border-color:#455f54}
+.ny .upcoming:hover,.ny .fan-tile:hover{border-color:var(--accent)}
+.ny .tour-promo{
+  position:relative;isolation:isolate;overflow:hidden;
+  background:linear-gradient(110deg,#0c1c17 22%,#112e26 70%,#10251f);
+  border-color:color-mix(in srgb,var(--accent) 64%,transparent)
+}
+.ny .tour-promo::before{
+  inset:0 0 0 auto;z-index:-1;width:78%;max-width:1050px;
+  background:var(--snow) repeat 0 0/440px 248px,url("img/ny-forest.svg") right bottom/cover no-repeat;
+  mask-image:linear-gradient(90deg,transparent,#000 28%)
+}
+.ny .news-item[data-giveaway],.ny .fan-tile{background:linear-gradient(115deg,var(--panel),var(--bg))}
+.ny .news-item[data-giveaway]:hover{background:var(--panel)}
+.ny main:has(>.back){position:relative}
+.ny main:has(>.back)::before{
+  top:0;right:5vw;width:88px;aspect-ratio:300/305;
+  background:var(--ornaments)
+}
+.ny .site-footer{background:radial-gradient(ellipse at bottom,#113328,transparent 78%)}
+@media(max-width:1020px) and (min-width:801px){
+  .ny .hero-copy{grid-template-columns:minmax(0,1fr) 20vw minmax(240px,.94fr);column-gap:10px}
+  .ny .tour-promo::before{mask-image:linear-gradient(90deg,transparent 12%,#000 49%)}
+  .ny .tag{font-size:10px;letter-spacing:.08em}
+  .ny .hero h1{font-size:4.8vw}
+  .ny .hero p{font-size:16px}
+  .ny .upcoming{padding:18px 16px}
+}
+@media(max-width:900px){
+  .ny body::before{top:72px}
+  .ny .site-nav{background:var(--frost),var(--bg)}
+}
+@media(max-width:800px){
+  .ny .hero{padding-block:48px 26px}
+  .ny .hero-copy{grid-template-columns:minmax(0,1fr) 32%;column-gap:6px}
+  .ny .hero-copy::after{top:-48px;max-height:208px}
+  .ny .hero p{font-size:16px}
+  .ny .hero h1{font-size:7.6vw}
+  .ny .upcoming{grid-column:1/-1}
+  .ny .tour-promo::before{width:100%;background-size:440px 248px,auto 83%;background-position:center top,59% bottom;mask-image:linear-gradient(100deg,transparent 8%,#0008 47%,#000)}
+  .ny main:has(>.back)::before{width:80px}
+  .ny main:has(>.back){padding-top:48px}
+}
+@media(max-width:580px){
+  .ny .hero-copy{display:flex;flex-direction:column;align-items:stretch}
+  .ny .hero-copy::after{left:auto;right:-2vw;width:min(45vw,26vw + 66px,214px)}
+  .ny .tag{max-width:51%;line-height:1.45;margin-bottom:10px;text-wrap:balance}
+  .ny .hero h1{width:fit-content;font-size:clamp(39px,12vw,64px)}
+  .ny .hero h1 span{display:block}
+  .ny .hero::before{mask-image:linear-gradient(90deg,#0004,#000)}
+  .ny .tour-promo::before{background-size:360px auto,auto 68%;background-position:50% 0,56% bottom;mask-image:linear-gradient(100deg,transparent 29%,#000 95%)}
+  .ny .site-header .brand::before{width:30px;left:-11px;top:-10px}
+}
+@media(max-width:389px){
+  .ny .tag{font-size:9px;letter-spacing:.05em}
+}
+@media(max-width:374px){
+  .ny .tour-promo{padding:18px}
+  .ny .tour-promo h2{font-size:22px}
+  .ny .giveaway-link{font-size:14px}
+  .ny .tour-promo p{text-wrap:balance}
+}
+@media(prefers-reduced-motion:no-preference){
+  .ny .hero::before{animation:ny-drift 4.8s ease-out}
+  @keyframes ny-drift{from{background-position:calc(50% - 14px) -64px}}
+}
